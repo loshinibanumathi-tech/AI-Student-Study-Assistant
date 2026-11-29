@@ -51,7 +51,7 @@ if st.button("Generate Study Help"):
             with st.spinner("AI is generating your answer..."):
 
                 response = client.models.generate_content(
-                    model="gemini-3.8-flash",
+                    model="gemini-3.5-flash-lite",,
                     contents=prompt
                 )
 
